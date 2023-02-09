@@ -7,7 +7,7 @@ Members
 | :------------- |:-------------| 
 | Haoyu Zhang | haoyu16 | 
 | Qingya Ye | qye | 
-| | smit |
+| Smit Patel | smit |
 | Marc-Andre-Haley | hmarcand |
 | | ablakoum | 
 
