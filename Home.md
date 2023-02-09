@@ -27,6 +27,9 @@ Project Scenario
 
 7. When Steph logs into her node she’ll see her stream and my public post will be on her stream. She should also see that I’ve liked and commented her post.
 
+[User Stories]()
+=========================
+
 Project Deliverables
 =========================
 * **Part 0** - [sign up a repo](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=6766828) 
