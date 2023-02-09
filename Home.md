@@ -32,7 +32,7 @@ The team(s) that you have coordinated with and their endpoints.
 
 Project Scenario
 =========================
-1. I log into _SociallyDistributed_. I see my **stream** which is filled with **posts** that have arrived in my **inbox**. I browse them and I click like on anything by my **friend** Steph who is on another **node**.
+1. I log into _SociallyDistributed_. I see my **stream** which is filled with **posts** that have arrived in my **inbox**. I browse them and I click **like** on anything by my **friend** Steph who is on another **node**.
 
 2. When I click **like**, my node sends a like object to Steph’s inbox that **references** her post.
 
