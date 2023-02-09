@@ -13,7 +13,7 @@ Members
 
 Project
 =========================
-* Part 1
-> []() 
-* Part 2
-* Part 3
+* Part 1 - sign up a repo 
+* Part 1 - 1/2 way implementation
+* Part 2 - Connect with Groups
+* Part 3 - Finish it off!
