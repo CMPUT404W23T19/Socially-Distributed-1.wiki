@@ -27,7 +27,7 @@ Project Scenario
 
 7. When Steph logs into her node she’ll see her stream and my public post will be on her stream. She should also see that I’ve liked and commented her post.
 
-[User Stories]()
+[User Stories](https://github.com/CMPUT404W23T19/Socially-Distributed/issues/5#issue-1577182337)
 =========================
 
 Project Deliverables
